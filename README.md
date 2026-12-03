@@ -4,6 +4,10 @@
 
 SkillPass Africa is a digital skills passport for young Africans to prove practical abilities, build verified portfolios, and connect with mentors, internships, apprenticeships, and employment opportunities.
 
+## Reviewer guide
+
+For a concise technical walkthrough, local setup, CI scope, reviewer checklist, and links to representative contributions authored by `Onoja217`, see [docs/INTERNSHIP-REVIEW.md](docs/INTERNSHIP-REVIEW.md).
+
 ## What SkillPass Africa does
 
 SkillPass Africa turns practical learning into verifiable evidence. Learners can discover skills, complete practical assessments, submit evidence, receive mentor verification, and build a portfolio that can be shared publicly.
